@@ -1,63 +1,82 @@
 <!doctype html>
 <html lang="en">
 <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>surprise🎉</title>
   <style>
     body {
       margin: 0;
-      height: 100vh;
+      min-height: 100vh;
       display: flex;
       justify-content: center;
       align-items: center;
       font-family: Arial, sans-serif;
       background: linear-gradient(135deg, #e4262c, #deaea1);
       text-align: center;
+      padding: 1rem;
     }
+
     .card {
       background: rgba(255, 255, 255, 0.15);
-      padding: 20px 30px;
+      padding: 1.5rem;
       border-radius: 12px;
       box-shadow: 0 4px 20px rgba(0,0,0,0.2);
-      max-width: 320px;
+      max-width: 400px;
+      width: 100%;
     }
+
     h1 {
-      margin: 0 0 10px;
-      font-size: 28px;
+      margin: 0 0 0.5rem;
+      font-size: clamp(1.5rem, 5vw, 2rem);
       color: #cb1515;
     }
+
     p {
-      margin: 0 0 15px;
-      font-size: 16px;
+      margin: 0 0 1rem;
+      font-size: clamp(0.9rem, 3.5vw, 1rem);
       color: #ffffff;
+      line-height: 1.5;
     }
+
     button {
       background: #fff;
       color: #ff6f91;
       border: none;
-      padding: 8px 14px;
+      padding: 0.6rem 1rem;
       border-radius: 8px;
       cursor: pointer;
       font-weight: bold;
+      font-size: 1rem;
+      transition: background 0.2s ease;
     }
+
     button:hover {
       background: #ffe5ec;
+    }
+
+    /* Extra mobile friendliness */
+    @media (max-width: 480px) {
+      .card {
+        padding: 1rem;
+      }
+      p {
+        font-size: 0.95rem;
+      }
     }
   </style>
 </head>
 <body>
   <div class="card">
     <h1>Happiest Birthday tutu🎂</h1>
-    <p>Happy Birthday, Mani! 🎉
-
-First of all, thank you to your mom for giving me such a wonderful friend—I’ll always be grateful for her and for our friendship. Thank you also for giving me a second chance. I truly hope you receive everything you’ve ever wished for, and I pray that the Almighty God blesses you abundantly. May He give you the strength to learn, grow, fall, and rise again, stronger each time. Amen.
-
-I want to take a moment to appreciate everything you’ve done—I’m genuinely proud of you. No matter how much time passes without us talking, I’ll always be here for you. You can reach out to me anytime, and I’ll be there.
-
-There’s so much I’d love to say and express, but I can’t put it all into words here. Just know that I wish you the strength to make it through everything—whether I’m by your side or not. 🌷🫂
-
-You’re still so young, so do whatever you want—because you can! Don’t let anyone stop you, or let their words bring you down. Keep going forward without listening to the noise around you. ✨
-
-22, but still a kid to me (a wonderful senior at the same time). You are truly an amazing person. 💙</p>
+    <p>
+      Happy Birthday, Mani! 🎉<br><br>
+      First of all, thank you to your mom for giving me such a wonderful friend—I’ll always be grateful for her and for our friendship. Thank you also for giving me a second chance. I truly hope you receive everything you’ve ever wished for, and I pray that the Almighty God blesses you abundantly. May He give you the strength to learn, grow, fall, and rise again, stronger each time. Amen.
+      I want to take a moment to appreciate everything you’ve done—I’m genuinely proud of you. No matter how much time passes without us talking, I’ll always be here for you. You can reach out to me anytime, and I’ll be there.
+      There’s so much I’d love to say and express, but I can’t put it all into words here. Just know that I wish you the strength to make it through everything—whether I’m by your side or not. 🌷🫂
+      You’re still so young, so do whatever you want—because you can! Don’t let anyone stop you, or let their words bring you down. Keep going forward without listening to the noise around you. ✨
+      22, but still a kid to me (a wonderful senior at the same time). You are truly an amazing person. 💙
+    </p>
     <button onclick="alert('you are blocked🎉 ')">Click for a surprise</button>
   </div>
 </body>
